@@ -1,0 +1,269 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Nazha E. · AI Engineer – RAG, AI Agents &amp; LLM Evaluation</title>
+  <meta name="description" content="AI Engineer building RAG systems and AI agents on your own data, tested with RAGAS and DeepEval before they reach your users.">
+  <meta property="og:title" content="Nazha E. · AI Engineer">
+  <meta property="og:description" content="RAG, AI Agents & LLM Evaluation. Assistants that answer from your data, measured before launch.">
+  <meta property="og:image" content="assets/claims/cover.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- ============ NAV ============ -->
+  <nav class="nav">
+    <div class="container nav-inner">
+      <a href="#top" class="logo">Nazha<span>.</span></a>
+      <div class="nav-links">
+        <a href="#projects">Projects</a>
+        <a href="#how">How I work</a>
+        <a href="#contact" class="btn btn-sm">Contact</a>
+      </div>
+    </div>
+  </nav>
+
+  <!-- ============ HERO ============ -->
+  <header class="hero" id="top">
+    <div class="container hero-grid">
+      <div>
+        <span class="eyebrow">Available for freelance projects</span>
+        <h1>Nazha E.</h1>
+        <p class="role">AI Engineer – <span class="grad">RAG, AI Agents &amp; LLM Evaluation</span></p>
+        <p class="pitch">
+          I build AI assistants and agents that work on your own documents and data,
+          keep a human in control where it matters, and are measured with RAGAS and
+          DeepEval before your users ever see them.
+        </p>
+        <div class="hero-cta">
+          <a href="#contact" class="btn">Let's talk about your project</a>
+          <a href="#projects" class="btn btn-ghost">See my work</a>
+        </div>
+      </div>
+      <div class="hero-stats">
+        <div class="stat"><strong>88%</strong><span>of insurance claims decided with no human, against a 70% target</span></div>
+        <div class="stat"><strong>1.00</strong><span>context recall: every needed document retrieved (RAGAS)</span></div>
+        <div class="stat"><strong>0.93</strong><span>faithfulness: answers grounded in the documents (DeepEval)</span></div>
+      </div>
+    </div>
+  </header>
+
+  <!-- ============ TECH STRIP ============ -->
+  <div class="tech-strip">
+    <div class="container">
+      <span>LangGraph</span><span>LangChain</span><span>MCP</span><span>Pinecone</span>
+      <span>FastAPI</span><span>React</span><span>PostgreSQL</span><span>AWS Bedrock &amp; AgentCore</span>
+      <span>Databricks</span><span>RAGAS</span><span>DeepEval</span><span>LangSmith</span><span>Langfuse</span>
+    </div>
+  </div>
+
+  <main>
+
+    <!-- ============ PROJECTS ============ -->
+    <section id="projects" class="container section">
+      <div class="section-head">
+        <span class="eyebrow">Selected work</span>
+        <h2>Projects</h2>
+        <p>Each one built end to end, from the data to the interface, and measured.</p>
+      </div>
+
+      <!-- AI Claims Agent -->
+      <article class="project">
+        <div class="project-media">
+          <img src="assets/claims/cover.png" alt="AI Claims Agent: claims queue dashboard" loading="lazy" data-zoom>
+          <div class="thumbs">
+            <img src="assets/claims/shot-1.png" alt="AI Claims Agent screenshot" loading="lazy" data-zoom>
+            <img src="assets/claims/shot-2.png" alt="AI Claims Agent screenshot" loading="lazy" data-zoom>
+          </div>
+        </div>
+        <div class="project-body">
+          <span class="tag">Insurance · Multi-agent</span>
+          <h3>AI Claims Agent</h3>
+          <p class="label">Problem</p>
+          <p>A travel insurer's handlers decide every claim by hand: reading the claim, checking it against the policy wording and the claims manual, then approving, declining or referring it.</p>
+          <p class="label">What I built</p>
+          <p>A swarm of up to 25 claim agents that work the queue in parallel, cite the policy section for every decision and calculate payouts with the insurer's own rules in code. Payouts over $1,000 pause for a senior handler's sign-off. An improver agent tunes the claim agent under human approval, and a Copilot answers handlers in the dashboard.</p>
+          <div class="metrics">
+            <div><strong>88%</strong><span>straight-through (target 70%)</span></div>
+            <div><strong>88%</strong><span>accuracy on held-out claims</span></div>
+            <div><strong>~$0.001</strong><span>model cost per claim</span></div>
+          </div>
+          <div class="stack"><span>LangGraph</span><span>MCP</span><span>AWS AgentCore</span><span>FastAPI</span><span>React</span><span>Supabase</span><span>Langfuse</span></div>
+        </div>
+      </article>
+
+      <!-- IT Support Agent -->
+      <article class="project reverse">
+        <div class="project-media">
+          <img src="assets/it-support/cover.png" alt="IT Support Agent" loading="lazy" data-zoom>
+          <button class="play" data-video="assets/it-support/demo.mp4">▶ Watch the 2-min demo</button>
+          <div class="thumbs">
+            <img src="assets/it-support/chat-and-agent-trace.png" alt="Chat and live agent trace" loading="lazy" data-zoom>
+            <img src="assets/it-support/deepeval.png" alt="DeepEval results" loading="lazy" data-zoom>
+          </div>
+        </div>
+        <div class="project-body">
+          <span class="tag">Agentic RAG · IT helpdesk</span>
+          <h3>IT Support Agent</h3>
+          <p class="label">Problem</p>
+          <p>Employees wait for IT to answer questions that are already covered in company documents.</p>
+          <p class="label">What I built</p>
+          <p>An agent that answers only from the company's documents, with sources. Hybrid search and re-ranking find the right passages, an evidence check runs before any answer is written, and it says it doesn't know instead of guessing. Includes streaming chat, document upload and a full audit log.</p>
+          <div class="metrics">
+            <div><strong>0.93</strong><span>faithfulness (DeepEval)</span></div>
+            <div><strong>1.00</strong><span>correctness &amp; security (DeepEval)</span></div>
+            <div><strong>1.00</strong><span>context precision &amp; recall (RAGAS)</span></div>
+          </div>
+          <div class="stack"><span>LangGraph</span><span>Pinecone hybrid + BM25</span><span>Cross-encoder</span><span>Tavily</span><span>FastAPI</span><span>PostgreSQL</span><span>LangSmith</span></div>
+        </div>
+      </article>
+
+      <!-- Fundamenta -->
+      <article class="project">
+        <div class="project-media">
+          <img src="assets/fundamenta/cover.png" alt="Fundamenta investor intelligence" loading="lazy" data-zoom>
+          <button class="play" data-video="assets/fundamenta/demo.mp4">▶ Watch the demo</button>
+          <div class="thumbs">
+            <img src="assets/fundamenta/dashboard.png" alt="Fundamenta dashboard" loading="lazy" data-zoom>
+          </div>
+        </div>
+        <div class="project-body">
+          <span class="tag">Finance · RAG</span>
+          <h3>Fundamenta</h3>
+          <p class="label">Problem</p>
+          <p>Investors and analysts spend hours reading hundreds of pages of annual reports to find key figures, risks and growth drivers.</p>
+          <p class="label">What I built</p>
+          <p>Upload a 10-K or annual report: the platform extracts revenue, net income, cash flow, risks and growth drivers into an executive dashboard, and answers questions in plain English, grounded strictly in the report, with strict rules for numbers.</p>
+          <div class="metrics">
+            <!-- TODO: replace with measured scores if you have them -->
+            <div><strong>[TODO]</strong><span>measured result</span></div>
+          </div>
+          <div class="stack"><span>FastAPI</span><span>Pinecone</span><span>Hybrid search</span><span>Groq</span><span>PostgreSQL</span><span>Docker</span></div>
+        </div>
+      </article>
+
+      <!-- Prevanta -->
+      <article class="project reverse">
+        <div class="project-media">
+          <img src="assets/prevanta/cover.png" alt="Prevanta sales forecasting" loading="lazy" data-zoom>
+          <button class="play" data-video="assets/prevanta/demo.mp4">▶ Watch the 2-min demo</button>
+          <div class="thumbs">
+            <img src="assets/prevanta/overview.png" alt="Prevanta overview dashboard" loading="lazy" data-zoom>
+            <img src="assets/prevanta/assistant.png" alt="Prevanta AI assistant" loading="lazy" data-zoom>
+          </div>
+        </div>
+        <div class="project-body">
+          <span class="tag">Retail · Forecasting + AI assistant</span>
+          <h3>Prevanta</h3>
+          <p class="label">Problem</p>
+          <p>Retailers need to know how many units of each product each store will sell, and why, to plan stock.</p>
+          <p class="label">What I built</p>
+          <p>A Databricks pipeline (bronze → silver → gold) that trains a LightGBM model and forecasts daily sales per product and store for the next 30 days. A dashboard shows actual vs forecast, and an AI assistant explains forecasts and answers sales questions from real SQL queries only.</p>
+          <div class="metrics">
+            <!-- TODO: put your WAPE vs naive baseline numbers here -->
+            <div><strong>[TODO]</strong><span>WAPE vs naive baseline</span></div>
+          </div>
+          <div class="stack"><span>Databricks</span><span>LightGBM</span><span>MLflow</span><span>FastAPI</span><span>React</span><span>Azure OpenAI</span></div>
+        </div>
+      </article>
+    </section>
+
+    <!-- ============ MORE PROJECTS ============ -->
+    <section class="container section section-tight">
+      <div class="section-head">
+        <h2>More projects</h2>
+      </div>
+      <div class="mini-grid">
+        <article class="mini">
+          <img src="assets/writer/cover.png" alt="Agent Writer" loading="lazy" data-zoom>
+          <div class="mini-body">
+            <h3>Agent Writer</h3>
+            <p>A LangGraph agent that researches a topic, plans the outline, writes sections in parallel and adds generated images.</p>
+            <div class="stack"><span>LangGraph</span><span>Tavily</span><span>Gemini</span><span>FastAPI</span></div>
+            <button class="link" data-video="assets/writer/demo.mp4">▶ Watch demo</button>
+          </div>
+        </article>
+        <article class="mini">
+          <img src="assets/travel/demo.png" alt="AI Travel Planner" loading="lazy" data-zoom>
+          <div class="mini-body">
+            <h3>AI Travel Planner</h3>
+            <p>A supervisor agent picks specialist agents (flights, hotels, weather, budget) and builds a day-by-day itinerary that a human approves.</p>
+            <div class="stack"><span>LangGraph</span><span>MCP</span><span>FastAPI</span><span>PostgreSQL</span></div>
+          </div>
+        </article>
+        <article class="mini">
+          <div class="mini-placeholder">🦷</div>
+          <div class="mini-body">
+            <h3>Dentora · Clara</h3>
+            <p>An AI receptionist for dental clinics that books, cancels and reschedules appointments by chat, voice or WhatsApp.</p>
+            <div class="stack"><span>LangGraph</span><span>Gemini</span><span>FastAPI</span><span>React</span></div>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <!-- ============ HOW I WORK ============ -->
+    <section id="how" class="section how">
+      <div class="container">
+        <div class="section-head">
+          <span class="eyebrow">Process</span>
+          <h2>How I work</h2>
+          <p>A clear path from your problem to a measured, working system.</p>
+        </div>
+        <ol class="steps">
+          <li>
+            <span class="num">01</span>
+            <h3>Discovery</h3>
+            <p>We define the problem, the users, your data and what "good" means, with real example questions.</p>
+          </li>
+          <li>
+            <span class="num">02</span>
+            <h3>Build</h3>
+            <p>I build the RAG pipeline or agent on your data, with sources, guardrails and a clean interface.</p>
+          </li>
+          <li>
+            <span class="num">03</span>
+            <h3>Evaluation</h3>
+            <p>I test it on a fixed question set with RAGAS and DeepEval and fix weak spots until the scores hold.</p>
+          </li>
+          <li>
+            <span class="num">04</span>
+            <h3>Delivery</h3>
+            <p>You get the deployed app, the code, the evaluation report and documentation your team can follow.</p>
+          </li>
+        </ol>
+      </div>
+    </section>
+
+    <!-- ============ CONTACT ============ -->
+    <section id="contact" class="container section">
+      <div class="contact-card">
+        <h2>Have a project in mind?</h2>
+        <p>Tell me about your data and the problem you want to solve. I'll reply within 24 hours.</p>
+        <div class="hero-cta center">
+          <a class="btn btn-light" href="mailto:[TODO-EMAIL]">✉ Email me</a>
+          <a class="btn btn-outline-light" href="https://www.linkedin.com/in/[TODO]" target="_blank" rel="noopener">LinkedIn</a>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <footer class="container footer">
+    <span>© 2026 Nazha E. · AI Engineer</span>
+    <a href="#top">Back to top ↑</a>
+  </footer>
+
+  <!-- Lightbox for images and videos -->
+  <div class="lightbox" id="lightbox" hidden>
+    <button class="close" aria-label="Close">×</button>
+    <div class="lightbox-content"></div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
